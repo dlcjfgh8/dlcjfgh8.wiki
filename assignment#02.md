@@ -16,4 +16,8 @@
 export 성공적으로 되었다고 떴는데.. 
 ![image](https://user-images.githubusercontent.com/112962839/190047556-852a95a1-d8cd-478b-b249-fa9dc20b01f6.png)
 여기에서 진전이 없네요
+----------수정---------
+![image](https://user-images.githubusercontent.com/112962839/193892009-ba4c8886-6d9a-4678-ae90-ba8fa711e5f6.png)
+다시 진행했습니다.
+
 프로그램이 생소해서 다시해도 어디에서 실수했는지 찾기가 어려웠습니다..ㅠㅠ
